@@ -1,0 +1,374 @@
+@media (max-width:992px) {
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: white;
+    }
+}
+
+
+@media (max-width:992px) {
+    .slider-content h1 {
+        font-size: 100px !important;
+        text-align: center !important;
+    }
+
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: white;
+        font-size: 17px !important;
+    }
+
+    .social-icons {
+        top: 25% !important;
+        right: 2% !important;
+    }
+
+    .slider-content p {
+        font-size: 18px !important;
+        text-align: center !important;
+    }
+
+    .contact-btn {
+        margin: 20px 0 !important;
+    }
+
+    .justify {
+        justify-content: center !important;
+    }
+
+    .about-bg-yellow {
+        /* visibility: hidden; */
+    }
+
+    .about-bg-blue {
+        /* visibility: hidden; */
+    }
+
+    .about-img {
+        margin-bottom: 100px !important;
+    }
+
+    .mt-105 {
+        margin-top: 80px !important;
+    }
+
+    .green-box {
+        width: 290px;
+        height: 290px;
+        border-radius: 12px;
+        left: 23px;
+        top: 312px;
+    }
+
+    .blue-box {
+        width: 290px;
+        height: 290px;
+        left: 5px;
+        top: 243px;
+    }
+}
+
+@media (max-width: 991px) {
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: #98c949;
+        font-size: 22px !important;
+    }
+
+    .social-icons {
+        top: 50% !important;
+        right: 2% !important;
+    }
+
+    .blue-box {
+        width: 371px;
+        height: 410px;
+        left: 28px;
+        top: 243px;
+    }
+
+    .green-box {
+        width: 418px;
+        height: 400px;
+        left: 125px;
+        top: 336px;
+    }
+
+    .shape-w-1 {
+        top: -11px;
+        right: 45px;
+    }
+
+    .shape-line {
+        top: 22px;
+        right: 46px;
+    }
+}
+
+
+@media (max-width: 768px) {
+    .shape-queen {
+        top: 32px;
+        right: 34% !important;
+    }
+
+    .blue-box {
+        width: 371px;
+        height: 410px;
+        left: 7px;
+        top: 243px;
+    }
+
+    .green-box {
+        width: 418px;
+        height: 400px;
+        left: 67px;
+        top: 336px;
+    }
+
+    .shape-w-1 {
+        top: -11px;
+        right: 12px;
+    }
+
+    .shape-line {
+        top: 22px;
+        right: 129px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+    .shape-line {
+        top: 22px;
+        right: 114px;
+    }
+
+
+    .green-box {
+        width: 370px;
+        height: 390px;
+        left: 151px;
+        top: 134px;
+    }
+
+    .blue-box {
+        width: 370px;
+        height: 400px;
+        left: 116px;
+        top: 101px;
+    }
+
+    .shape-queen {
+        top: 32px;
+        right: 15% !important;
+    }
+
+
+    .slider-content h1 {
+        font-size: 100px !important;
+        text-align: center !important;
+    }
+
+    .banner-text {
+        font-size: 1.5rem;
+    }
+
+    .social-icons ul li {
+        margin-bottom: 8px !important;
+    }
+
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: black;
+        font-size: 22px !important;
+    }
+
+    .social-icons {
+        top: 25% !important;
+        right: 2% !important;
+    }
+
+    .shape-w-1 {
+        top: -23px;
+        right: -40px;
+    }
+
+    .circle-progress span {
+        font-size: 35px;
+        left: 51%;
+        top: 59%;
+    }
+
+    .qualification p {
+        font-size: 17px;
+    }
+
+}
+
+@media (max-width: 576px) {
+    .shape-queen {
+        top: 32px;
+        right: 15% !important;
+    }
+
+    .slider-content h1 {
+        font-size: 110px !important;
+        text-align: center !important;
+    }
+
+    .blue-box {
+        /* visibility: hidden; */
+        display: none;
+    }
+
+    .green-box {
+        width: 418px;
+        height: 460px;
+        left: 58px;
+        top: 89px;
+    }
+
+    .shape-w-1 {
+        top: -6px;
+        right: -26px;
+    }
+
+    .shape-line {
+        top: 22px;
+        right: 25px;
+    }
+
+    .social-icons {
+        top: 42% !important;
+        right: 2% !important;
+    }
+
+    .social-icons ul li i {
+        color: #ffffff !important;
+    }
+}
+
+@media (max-width: 575px) {
+    .shape-line {
+        top: 15px;
+        right: 63px;
+    }
+
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: rgb(255, 254, 254);
+        font-size: 22px !important;
+    }
+
+    .social-icons {
+        top: 43% !important;
+        right: 2% !important;
+    }
+
+
+    .circle-progress span {
+        font-size: 32px;
+        left: 50%;
+        top: 61%;
+    }
+
+    .qualification p {
+        font-size: 16px;
+    }
+
+    .edu-hat {
+            width: 120px;
+        height: 54px;
+    }
+
+
+}
+
+@media (max-width: 361px) {
+    .shape-line {
+        top: 15px;
+        right: 46px;
+    }
+
+
+    .green-box {
+        width: 243px;
+        height: 285px;
+        left: 36px;
+        top: 60px;
+    }
+
+    .slider-content h1 {
+        font-size: 80px !important;
+        text-align: center !important;
+    }
+
+    .banner-text {
+        font-size: 1.2rem;
+    }
+
+    .social-icons ul li i {
+        width: 40px;
+        height: 40px;
+        color: #ffffff;
+        font-size: 20px !important;
+    }
+
+    .social-icons {
+        top: 31% !important;
+        right: 2% !important;
+    }
+
+    .social-icons ul li {
+        margin-bottom: 4px !important;
+    }
+
+    .social-icons ul li i {
+        color: #ffffff;
+        font-size: 15px !important;
+    }
+
+    .social-icons {
+        top: 31% !important;
+        right: 2% !important;
+    }
+
+    .shape-queen {
+        top: 32px;
+        right: 9% !important;
+    }
+
+    .shape-w-1 {
+        top: -4px;
+        right: -25px;
+    }
+
+    .social-icons ul li {
+    background-color: transparent;
+    width: 35px;
+    height: 35px;
+    }
+
+    .social-icons ul li:hover {
+        background-color: #98c949;
+        width: 35px;
+        height: 35px;
+    }
+
+    .qualification p {
+        font-size: 15px;
+    }
+
+    .edu-hat {
+    width: 215px;
+        height: 54px;
+    }
+
+}
